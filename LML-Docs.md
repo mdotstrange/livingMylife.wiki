@@ -21,4 +21,4 @@
 * Edit in canned animations to smooth out/improve performance
 
 ## Questions/To research
-* Slow motion Slate cutscene with normal speed audio + lip sync
+* Slow motion Slate cutscene with normal speed audio + lip sync [SOLVED]
