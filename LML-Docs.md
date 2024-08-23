@@ -1,6 +1,7 @@
 ## Production workflow
-(~~* Storyboard for all sequences/songs~~)
-* Do second pass on sets with changes/required items/etc for storyboarded scenes
+* (~~ Storyboard for all sequences/songs~~)
+* (~~Do second pass on sets with changes/required items/etc for storyboarded scenes~~)
+* Do first pass of cutscenes using temp vocals/music
 * Hire voice actors to record final vocals
 * Animate scenes using final vocals with temp orchestration
 * Do final orchestration for songs
