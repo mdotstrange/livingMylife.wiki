@@ -22,3 +22,32 @@
 
 ## Questions/To research
 * Slow motion Slate cutscene with normal speed audio + lip sync [SOLVED]
+
+## Start sequencing cutscenes before final vocals/music?
+* Would be first pass of cutscenes while I wait for final vocals/music
+* General timing/length of music won't change?
+* Tempo changes and structural changes will throw it off though
+* Can just go in and lay in the music, decide how much ambience before and after the song
+* Can rough out the structure of the cutscene: Ex. shot on ActorA, shot follows car etc
+* Can do a pass to add actors, do rough blocking of scene with actors, base camera work
+* Could even do a pass of canned animations for the actors
+* Replace appropriate canned parts with mocap that will be recorded when the music/vocals are final
+* Break cutscenes into ~45 second pieces to keep the UI snappy
+
+## What does the finished first cutscene pass look like?
+* All shots sequenced to the temp music
+* All actors/major elements/fx are present, might add more/fine fx in second pass
+* Canned animations are used for actors
+* Key facial blendshapes are set (sad face for this part, happy face for this part etc)
+* Lip sync is present and working
+* Facial animation is not present (needs final performance for that)
+* Key cutscene shots match storyboard frames, cutaways are added after final are dropped in
+
+## What is added in the second pass?
+* Final vocal for lip sync
+* Final music to fine cut to
+* Motion capture animation
+* Fine/detailed fx that require final vocals/music
+* Facial blendshape animation/facial animation
+* Additional cutaways etc to accentuate final vocals/music
+
