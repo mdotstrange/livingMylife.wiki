@@ -52,3 +52,10 @@
 * Facial blendshape animation/facial animation
 * Additional cutaways etc to accentuate final vocals/music
 
+## Notes after starting first pass on first sequence
+* Only one cutscene per project file!
+* Do not split camera tracks as camera saving goes haywire after
+* Do pre-cut audio for song segments
+* Keep segments ~30 seconds
+* Those LumenRay lights are annoying with transparency
+
