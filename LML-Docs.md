@@ -59,3 +59,10 @@
 * Keep segments ~30 seconds
 * Those LumenRay lights are annoying with transparency
 
+## Notes after first sequence pass 1 finished
+* Lumen asset is annoying asf, don't use- made my own fake volumetric rays that works better
+* Don't re-use cutscenes, delete and start again to minimize camera fuckiness
+* Animating timescale in Slate fucks everything up don't use it- use overcranking for slowmo like in M doll
+* UMotion is very handy, use it a lot to customize poses/anims
+* Pre-cutting audio makes everything much easier
+
