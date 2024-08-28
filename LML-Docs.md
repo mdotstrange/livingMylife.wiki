@@ -74,3 +74,8 @@
 * After I get mocap working correctly need to test Unity preview would be useful to prevent geometry intersections
 * Not following storyboards really at all- I glance at them but just kinda feel the flow maaaan
 
+## Mocap notes
+* its all about the calibration
+* 1 Magnetic calibration 2 Steady calibration 3 Check sensor signals 4 Check magnetic sensor signals
+* as of rn- have to massage data by bringing into Unity and fixing the clips T poses then modifying them in Umotion
+
