@@ -66,3 +66,11 @@
 * UMotion is very handy, use it a lot to customize poses/anims
 * Pre-cutting audio makes everything much easier
 
+## Notes after 2 sequences finished
+* Degen men rigs have fucked hands- hope that asset creators other models/rigs don't have fucked hands 0_0
+* Did some mocap but the suit was wonky root motion was reversed and legs/feet were inaccurate- did the best I could with it
+* Tested an animation on Anime hero with a face, his neck came through suit need to modify the mesh
+* Need to have a clapper or some way to know what mocap anim is synced with what
+* After I get mocap working correctly need to test Unity preview would be useful to prevent geometry intersections
+* Not following storyboards really at all- I glance at them but just kinda feel the flow maaaan
+
