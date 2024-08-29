@@ -78,4 +78,6 @@
 * its all about the calibration
 * 1 Magnetic calibration 2 Steady calibration 3 Check sensor signals 4 Check magnetic sensor signals
 * as of rn- have to massage data by bringing into Unity and fixing the clips T poses then modifying them in Umotion
+* workspace should have between 40-50 microteslas ut
+* keep sensors in box, don't touch electronics/metal while wearing sensors- use mouse/keyboard don't touch computer
 
