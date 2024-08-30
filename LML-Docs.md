@@ -78,6 +78,11 @@
 * its all about the calibration
 * 1 Magnetic calibration 2 Steady calibration 3 Check sensor signals 4 Check magnetic sensor signals
 * as of rn- have to massage data by bringing into Unity and fixing the clips T poses then modifying them in Umotion
-* workspace should have between 40-50 microteslas ut
+* workspace should have between 40-50 micro-teslas ut
 * keep sensors in box, don't touch electronics/metal while wearing sensors- use mouse/keyboard don't touch computer
+
+## Notes after 3 sequences finished
+* Seems with mocap can do a sequence in 3 days, was a little tight though so four days prob more realistic for average sequence
+* 4 days x 30 songs = 120 days- roughly 4 months- not bad
+* though some will take 5 - 7 depending on complexity- so should be around 6 months?
 
