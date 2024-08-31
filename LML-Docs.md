@@ -86,3 +86,10 @@
 * 4 days x 30 songs = 120 days- roughly 4 months- not bad
 * though some will take 5 - 7 depending on complexity- so should be around 6 months?
 
+## Mocap massage notes
+* Tried a new space with proper magnetometer readings and did proper calibration procedures
+* Got cleaner results but still had hand inaccuracy, recalibrated often to minimize drift
+* TPose stored in exported fbx's are off so have to edit them
+* Created editor script that does %99 of the cleanup for me
+* So after fbx export I trim the clips down then do the cleanup
+
