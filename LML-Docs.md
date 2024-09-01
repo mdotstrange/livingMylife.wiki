@@ -92,4 +92,8 @@
 * TPose stored in exported fbx's are off so have to edit them
 * Created editor script that does %99 of the cleanup for me
 * So after fbx export I trim the clips down then do the cleanup
+* Had to re-record a mocap session as the upper arm straps were flipping- couldn't clean up bad anim
+* Re-recorded and was usable BUT found the broom prop I was using caused the hand sensors to magnetize
+* Also when I moved to the right side of the room by an electric piano it affected the sensors- moving capture back into the garage
+
 
