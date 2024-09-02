@@ -98,3 +98,13 @@
 * Also helps to start every recorded anim with a t-pose
 * Export Axis Studio fbx with displacement
 
+## Notes after four sequences finished
+* Workflow is...
+1. Orchestrate song (1 days work)
+2. Make mocap list of animations to capture (10 minutes)
+3. Perform mocap clips (1 - 2 hours)
+4. Process mocap clips(fix t-poses, add toes etc) (1-2 hours)
+5. Animate sequence in Unity/Slate (1-3 days)
+
+
+
