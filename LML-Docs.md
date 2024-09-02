@@ -96,4 +96,5 @@
 * Re-recorded and was usable BUT found the broom prop I was using caused the hand sensors to magnetize
 * Also when I moved to the right side of the room by an electric piano it affected the sensors- moving capture back into the garage
 * Also helps to start every recorded anim with a t-pose
+* Export Axis Studio fbx with displacement
 
