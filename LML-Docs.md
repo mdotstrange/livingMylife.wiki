@@ -106,5 +106,8 @@
 4. Process mocap clips(fix t-poses, add toes etc) (1-2 hours)
 5. Animate sequence in Unity/Slate (1-3 days)
 
+* After doing Anime Hero Zero wear he wears a helmet I forgot about facial expressions for DyinInThisCity 0_0 added em in tho
+* Remember to use facial expressions! Need to make more for Strange Girl tho
+
 
 
