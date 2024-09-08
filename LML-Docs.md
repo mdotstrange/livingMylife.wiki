@@ -109,5 +109,12 @@
 * After doing Anime Hero Zero wear he wears a helmet I forgot about facial expressions for DyinInThisCity 0_0 added em in tho
 * Remember to use facial expressions! Need to make more for Strange Girl tho
 
-
+## Notes after six sequences finished
+* Sequences are taking an average of 2.5 days per sequence- not bad- can finish the whole thing in 3-4 months at that pace
+* Mocap is getting cleaner- just updated by avatar t-pose script so should get cleaner output now
+* Experiment with different color maps per sequence like Race to nowhere
+* Don't think I'll need two mocap suits for this production- only one of the sequences warrants it
+* The music is coming out much better than I thought even with just Ai(Audimee) voices
+* Should I get a domain and make a site for the musical?
+* Re-exported/fixed SpinningTheGun mocap so can go back and replace for bad hands if I want to
 
