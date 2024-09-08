@@ -117,4 +117,5 @@
 * The music is coming out much better than I thought even with just Ai(Audimee) voices
 * Should I get a domain and make a site for the musical?
 * Re-exported/fixed SpinningTheGun mocap so can go back and replace for bad hands if I want to
+* Once all "music videos" are done make notes for silent "story scenes" in between songs then make them
 
