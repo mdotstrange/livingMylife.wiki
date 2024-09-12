@@ -119,3 +119,9 @@
 * Re-exported/fixed SpinningTheGun mocap so can go back and replace for bad hands if I want to
 * Once all "music videos" are done make notes for silent "story scenes" in between songs then make them
 
+## Notes after seven sequences finished
+* Still some actors I forgot to add facial expressions to
+* Mocap export is pretty clean but still some weird shoulder or knee flips
+* Experimenting with the idea of hiring dancers to films themselves doing choreography to the songs so I can use video to mocap on it
+* Complex slow setups are a bitch so avoid them
+
