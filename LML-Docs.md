@@ -125,3 +125,10 @@
 * Experimenting with the idea of hiring dancers to films themselves doing choreography to the songs so I can use video to mocap on it
 * Complex slow setups are a bitch so avoid them
 
+## Notes after nine sequences finished
+* Slow slate timelines fucking suck maaaaan
+* Dynamic bone was slowing the timeline down to nothing was terrible
+* remember to remove King of Evil face light- got added when I updated his prefab with cloth colliders
+* Remember strobes and facial expressions
+* Got the mocap workflow down well now
+
