@@ -132,3 +132,7 @@
 * Remember strobes and facial expressions
 * Got the mocap workflow down well now
 
+## Notes after ten sequences done
+* So far so good- trying to balance the energy/vibe between songs and sections- its like a visual album
+* I could do the whole thing alone- all voices me using Audimee, all mocap by me, all scenes directed/animated by me- pretty exciting
+
