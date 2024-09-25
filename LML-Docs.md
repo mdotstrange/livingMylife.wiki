@@ -136,3 +136,6 @@
 * So far so good- trying to balance the energy/vibe between songs and sections- its like a visual album
 * I could do the whole thing alone- all voices me using Audimee, all mocap by me, all scenes directed/animated by me- pretty exciting
 
+## Notes after eleven sequences done
+* went back and read through these notes- doing the first pass using canned anim was a dumb idea I haven't been doing as the camera work depends on the animations so if I made a sequence using canned the camera work would be for that canned anim sequence if I added the mocap anim later I'd have to them adjust/change all the camera work which would be a waste of time so I'm doing the mocap as I go
+* Going to try Slack for team chat- I used Slack before discord but stopped using it years back- discord is a mess of public server stuff/personal stuff/work stuff/scammers etc so going to try moving work to slack so there's no distractions
