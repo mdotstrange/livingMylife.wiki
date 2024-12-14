@@ -139,3 +139,13 @@
 ## Notes after eleven sequences done
 * went back and read through these notes- doing the first pass using canned anim was a dumb idea I haven't been doing as the camera work depends on the animations so if I made a sequence using canned the camera work would be for that canned anim sequence if I added the mocap anim later I'd have to them adjust/change all the camera work which would be a waste of time so I'm doing the mocap as I go
 * Going to try Slack for team chat- I used Slack before discord but stopped using it years back- discord is a mess of public server stuff/personal stuff/work stuff/scammers etc so going to try moving work to slack so there's no distractions
+
+## Notes after twenty six sequences done
+* overall production is pretty smooth, had some mocap hiccups solved by disconnecting/reconnecting the sensors and calibrating several times also got some mocap fatigue feeling like running out of choreography ideas for songs with not much action with
+female characters so used canned animation instead of mocap for these parts/sequence and it works out well as it gives a different calmer vibe
+* Hired One-Card to do the subtitles for the film- doing them karaoke style with the active word highlighted and they will be burned into the release
+* Hired "Yeltsin is Illuminati" to mix the film, have just sent him stems for one song as a workflow test going to send him all the stuff in the new year(2025) as it is December 14th 2024 now
+* At one point two mocap sensors were not working/malfunctioning and I thought I was going to have to replace them but them they just both started working normally again
+* On the next musical I probably won't do the mocap/choreography myself- probably hire professional dancers/choreography and rent/hire out a mocap studio that has a Vicon setup so they can deal with all the technical blah
+* 26/31 of the films sequences are complete now- the current running time is 81 minutes- final should be around 90-100 minutes
+
